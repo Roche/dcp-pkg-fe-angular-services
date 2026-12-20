@@ -2,6 +2,8 @@
  * Public API Surface of angular-components
  */
 
+// Adapters
+export * from './adapters';
 
 // Shared
 export * from './shared';

@@ -12,6 +12,9 @@
 npm-debug.log
 yarn-error.log
 
+# Packed library (local testing and the CI build:lib job: npm pack ./dist/open-dcp/angular-services)
+/*.tgz
+
 # IDEs and editors
 .idea/
 .project
